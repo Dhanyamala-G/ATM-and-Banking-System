@@ -1,7 +1,6 @@
 # ATM-AND-BANKING-SYSTEM
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040066
+# Name: Dhanyamala Gokul Kumar
 
 
 # AIM:
@@ -77,6 +76,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1203" height="697" alt="image" src="https://github.com/user-attachments/assets/bb8f262c-d09d-413d-8a26-3e0a39465c4c" />
 
 
 
@@ -89,6 +89,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1442" height="843" alt="image" src="https://github.com/user-attachments/assets/af608275-819d-4265-9cad-ca31657ca94f" />
 
 
 
@@ -108,6 +109,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="741" height="633" alt="image" src="https://github.com/user-attachments/assets/0d6c740b-0045-463a-8e51-5c2effc50a4b" />
 
 
 
@@ -129,6 +131,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="927" height="550" alt="image" src="https://github.com/user-attachments/assets/569bbd92-07b2-4258-9334-e242a308892b" />
 
 
 
